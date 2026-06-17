@@ -1,0 +1,53 @@
+
+body {
+    font-family: sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 20px;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between; 
+    background-color: #111;
+    padding: 15px;
+    color: white;
+}
+
+.navbar a {
+    color: white;
+    margin-left: 15px;
+    text-decoration: none;
+}
+
+.bio {
+    text-align: center;
+    padding: 40px 0;
+}
+
+.goalsbutton {
+    background-color: #0052cc;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px; 
+}
+
+.card {
+    background-color: white;
+    padding: 15px;
+    border-radius: 10px; 
+    text-align: center;
+}
+
+.blue-gradient {
+    height: 100px;
+    background: linear-gradient(to right, #002395, #ed2939); 
+    border-radius: 5px;
+}
+
+.white-gradient {
+    height: 100px;
+    background: linear-gradient(to right, #e3e3e3, #8a8a8a); 
+    border-radius: 5px;
+}
